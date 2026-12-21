@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Четыре интерактивных задания по анимации HTML, CSS и JavaScript.">
+  <title>Анимации · Мацулин Дмитрий</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">✳</span><span>АНИМАЦИИ<small>Мацулин Дмитрий · ИВТ 4</small></span></a>
+      <nav aria-label="Навигация по заданиям"><a href="#task-1">Задание 1</a><a href="#task-2">Задание 2</a><a href="#task-3">Задание 3</a><a href="#task-4">Задание 4</a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="intro"><div><p class="eyebrow">Лабораторная работа · HTML / CSS / JS</p><h1>Мир <em>в движении.</em></h1><p>Четыре интерактивных упражнения по веб-анимации. Выберите задание и попробуйте управлять движением объектов.</p></div><div class="intro-author"><strong>Мацулин Дмитрий</strong><span>3 курс · ИВТ 4</span><span>Направление «Администратор»</span></div></section>
+
+    <section class="demo-card" id="task-1" aria-labelledby="title-1">
+      <div class="demo-heading"><span class="number">01</span><div><p class="eyebrow">Задание 1</p><h2 id="title-1">Смена времени суток</h2></div></div>
+      <p class="section-copy">Переключите режим, чтобы наблюдать закат, появление луны и мерцание звёзд. Второе нажатие возвращает солнечное небо.</p>
+      <div class="sky-scene" data-sky aria-label="Дневное небо с солнцем и облаком">
+        <div class="sky-haze" aria-hidden="true"></div>
+        <div class="sun" aria-hidden="true"><span></span></div>
+        <div class="moon" aria-hidden="true"></div>
+        <div class="cloud" aria-hidden="true"><span></span></div>
+        <div class="stars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="horizon" aria-hidden="true"></div>
+        <span class="scene-caption" data-scene-caption>Сейчас: дневное небо</span>
+      </div>
+      <button class="pill-button" type="button" data-toggle-sky aria-pressed="false">Переключить на ночь <span aria-hidden="true">☾</span></button>
+    </section>
+
+    <section class="demo-card" id="task-2" aria-labelledby="title-2">
+      <div class="demo-heading"><span class="number">02</span><div><p class="eyebrow">Задание 2</p><h2 id="title-2">Анимация стрелок</h2></div></div>
+      <p class="section-copy">Используйте стрелки для перемещения между пятью позициями. При достижении границы стрелка плавно превращается в линию.</p>
+      <div class="pager" data-pager>
+        <button class="pager-arrow is-edge" type="button" data-page-dir="-1" aria-label="Предыдущий шаг" disabled><span class="arrow-shape" aria-hidden="true"><i></i><b></b><em></em></span><span class="bar-shape" aria-hidden="true"></span></button>
+        <div class="pager-center"><output data-page-count aria-live="polite">1 / 5</output><div class="page-track" aria-hidden="true"><span data-track-fill></span></div></div>
+        <button class="pager-arrow" type="button" data-page-dir="1" aria-label="Следующий шаг"><span class="arrow-shape" aria-hidden="true"><i></i><b></b><em></em></span><span class="bar-shape" aria-hidden="true"></span></button>
+      </div>
+      <p class="pager-note" data-page-caption aria-live="polite">Позиция 1 из 5 · начало</p>
+    </section>
+
+    <section class="demo-card" id="task-3" aria-labelledby="title-3">
+      <div class="demo-heading"><span class="number">03</span><div><p class="eyebrow">Задание 3</p><h2 id="title-3">Колебание шаров</h2></div></div>
+      <p class="section-copy">Приведите маятник в движение. Импульс переходит от крайнего шара к противоположному, а колебания постепенно затухают.</p>
+      <div class="cradle-stage">
+        <button class="cradle" type="button" data-cradle aria-label="Начать колебания шариков слева направо">
+          <span class="cradle-frame" aria-hidden="true">
+            <span class="cradle-post post-left"></span><span class="cradle-post post-right"></span><span class="cradle-beam"></span><span class="cradle-base"></span>
+            <span class="pendulum pendulum-one"><i class="thread thread-left"></i><i class="thread thread-right"></i><b class="metal-ball"></b></span>
+            <span class="pendulum pendulum-two"><i class="thread thread-left"></i><i class="thread thread-right"></i><b class="metal-ball"></b></span>
+            <span class="pendulum pendulum-three"><i class="thread thread-left"></i><i class="thread thread-right"></i><b class="metal-ball"></b></span>
+            <span class="pendulum pendulum-four"><i class="thread thread-left"></i><i class="thread thread-right"></i><b class="metal-ball"></b></span>
+            <span class="pendulum pendulum-five"><i class="thread thread-left"></i><i class="thread thread-right"></i><b class="metal-ball"></b></span>
+          </span>
+          <span class="cradle-hint">Нажмите на маятник</span>
+        </button>
+      </div>
+      <div class="cradle-controls"><button class="small-button primary" type="button" data-cradle-start>Начать</button><button class="small-button" type="button" data-cradle-pause disabled>Пауза</button><button class="small-button reset-button" type="button" data-cradle-reset aria-label="Вернуть шарики в покой">↻</button><output data-cradle-status aria-live="polite">Остановка</output></div>
+    </section>
+
+    <section class="demo-card rooster-card" id="task-4" aria-labelledby="title-4">
+      <div class="demo-heading"><span class="number">04</span><div><p class="eyebrow">Задание 4</p><h2 id="title-4">Танцующий петух</h2></div></div>
+      <p class="section-copy">Запустите танец персонажа. Голова, крылья, лапы и хвост двигаются независимо благодаря CSS-анимациям.</p>
+      <div class="rooster-stage" data-rooster-stage>
+        <div class="rooster" data-rooster role="img" aria-label="Стилизованный петушок из геометрических фигур">
+          <div class="tail" aria-hidden="true"><i class="tail-feather feather-one"></i><i class="tail-feather feather-two"></i><i class="tail-feather feather-three"></i><i class="tail-feather feather-four"></i></div>
+          <div class="body" aria-hidden="true"><i class="belly"></i><i class="wing"><b></b><b></b><b></b></i><i class="body-feather feather-a"></i><i class="body-feather feather-b"></i></div>
+          <div class="neck" aria-hidden="true"></div>
+          <div class="head" aria-hidden="true"><i class="comb"><b></b><b></b><b></b><b></b></i><i class="eye"></i><i class="beak"></i><i class="wattle"></i></div>
+          <div class="leg leg-one" aria-hidden="true"><i></i><b></b></div>
+          <div class="leg leg-two" aria-hidden="true"><i></i><b></b></div>
+          <div class="ground-shadow" aria-hidden="true"></div>
+        </div>
+        <span class="rooster-spark spark-one" aria-hidden="true">✦</span><span class="rooster-spark spark-two" aria-hidden="true">✧</span>
+      </div>
+      <div class="rooster-controls"><button class="pill-button" type="button" data-toggle-rooster aria-pressed="false">Начать танец <span aria-hidden="true">↗</span></button><p class="motion-note">Повторное нажатие останавливает движение</p></div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-row"><span>Мацулин Дмитрий · 3 курс · ИВТ 4</span><a href="#top">В начало ↑</a></div></footer>
+</body>
+</html>
+
